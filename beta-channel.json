@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "message": "Thank you for testing! Your save stays on the phone: copy the folder FatalFrame3-Beta/mc0 into FatalFrame3, and the release continues from it.",
+  "min_beta": 1,
+  "min_beta_message": "A newer Beta is out. Install it over this one: your saves and settings stay."
+}
